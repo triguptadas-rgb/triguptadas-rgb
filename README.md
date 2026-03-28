@@ -12,4 +12,9 @@
 - 💡 Interested in Web Development & UI/UX
 - 🛠️ Learning JavaScript deeply
 - ⚡ Quite skilled in C and DSA
+
+- ## 🌦️ Projects
+
+### Skyglass Weather App  
+🔗 https://triguptadas-rgb.github.io/skyglass-weather/
   
